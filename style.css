@@ -97,6 +97,9 @@ nav a:hover { color: var(--pink-deep); }
   display: block;
 }
 
+/* Vector art (Reel Deep) scales smoothly; pixel art stays crisp. */
+.banner.smooth, .game-head img.smooth { image-rendering: auto; }
+
 .badge {
   display: inline-block;
   background: var(--ink);
